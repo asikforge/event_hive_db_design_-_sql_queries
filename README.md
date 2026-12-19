@@ -1,1 +1,1 @@
-# EventHive — Database Design & SQL Queries
+event_hive_db_design_&_sql_queries
