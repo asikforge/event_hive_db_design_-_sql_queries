@@ -18,8 +18,8 @@ select
   b.status "status"
 from
   bookings as b
-  join users as u on b.attendee_id = u.id
-  join events as e on b.event_id = e.id
+  inner join users as u on b.attendee_id = u.id
+  inner join events as e on b.event_id = e.id
 order by b.id asc;
 
 -- Query 2
